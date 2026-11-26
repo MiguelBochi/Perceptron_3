@@ -196,7 +196,7 @@ int main(int argc, char *argv[]) {
      * serão utilizados os valores padrão.
      */
 
-    double taxa_aprendizado = 0.01;
+    double taxa_aprendizado = 0.001;
     int epocas = 100;
 
     if (argc >= 4) {
